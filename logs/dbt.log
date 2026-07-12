@@ -1,0 +1,101 @@
+[0m22:37:24.401599 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021172B46960>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021170834B30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000211708734D0>]}
+
+
+============================== 22:37:24.411702 | 07516e3d-99ae-406d-992c-e6e080220361 ==============================
+[0m22:37:24.411702 [info ] [MainThread]: Running with dbt=1.12.0-b3
+[0m22:37:24.412735 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\SURF\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt init hvftr_transform', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m22:37:24.463249 [debug] [MainThread]: Starter project path: C:\Users\SURF\hvftr_pipeline\venv\Lib\site-packages\dbt\include\starter_project
+[0m22:37:24.503623 [info ] [MainThread]: Setting up your profile.
+[0m22:37:57.262681 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m22:37:57.263696 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m22:37:57.263696 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m22:38:59.114371 [info ] [MainThread]: Profile hvftr_transform written to C:\Users\SURF\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m22:38:59.121682 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m22:38:59.123756 [info ] [MainThread]: dbt version: 1.12.0-b3
+[0m22:38:59.124714 [info ] [MainThread]: python version: 3.12.10
+[0m22:38:59.124714 [info ] [MainThread]: python path: C:\Users\SURF\hvftr_pipeline\venv\Scripts\python.exe
+[0m22:38:59.125753 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m22:38:59.195800 [info ] [MainThread]: Using profiles dir at C:\Users\SURF\.dbt
+[0m22:38:59.196802 [info ] [MainThread]: Using profiles.yml file at C:\Users\SURF\.dbt\profiles.yml
+[0m22:38:59.197796 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\SURF\hvftr_pipeline\hvftr_transform\dbt_project.yml
+[0m22:38:59.199336 [info ] [MainThread]: adapter type: snowflake
+[0m22:38:59.200402 [info ] [MainThread]: adapter version: 1.11.6
+[0m22:38:59.335885 [info ] [MainThread]: Configuration:
+[0m22:38:59.336895 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m22:38:59.336895 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m22:38:59.337934 [info ] [MainThread]: Required dependencies:
+[0m22:38:59.337934 [debug] [MainThread]: Executing "git --help"
+[0m22:38:59.399173 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m22:38:59.400174 [debug] [MainThread]: STDERR: "b''"
+[0m22:38:59.400174 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m22:38:59.401173 [info ] [MainThread]: Connection:
+[0m22:38:59.401173 [info ] [MainThread]:   account: FELKKKR-KC20699
+[0m22:38:59.401173 [info ] [MainThread]:   user: PEGIPJ
+[0m22:38:59.402572 [info ] [MainThread]:   database: HVFTR_PIPELINE
+[0m22:38:59.402572 [info ] [MainThread]:   warehouse: BANKING_WH
+[0m22:38:59.403598 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m22:38:59.403598 [info ] [MainThread]:   schema: OPERATIONAL
+[0m22:38:59.403598 [info ] [MainThread]:   authenticator: None
+[0m22:38:59.405689 [info ] [MainThread]:   oauth_client_id: None
+[0m22:38:59.406593 [info ] [MainThread]:   query_tag: None
+[0m22:38:59.406593 [info ] [MainThread]:   client_session_keep_alive: False
+[0m22:38:59.406593 [info ] [MainThread]:   host: None
+[0m22:38:59.407718 [info ] [MainThread]:   port: None
+[0m22:38:59.407718 [info ] [MainThread]:   proxy_host: None
+[0m22:38:59.408764 [info ] [MainThread]:   proxy_port: None
+[0m22:38:59.408764 [info ] [MainThread]:   protocol: None
+[0m22:38:59.409732 [info ] [MainThread]:   connect_retries: 1
+[0m22:38:59.409732 [info ] [MainThread]:   connect_timeout: None
+[0m22:38:59.410729 [info ] [MainThread]:   retry_on_database_errors: False
+[0m22:38:59.410729 [info ] [MainThread]:   retry_all: False
+[0m22:38:59.411730 [info ] [MainThread]:   insecure_mode: False
+[0m22:38:59.411730 [info ] [MainThread]:   reuse_connections: True
+[0m22:38:59.411730 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m22:38:59.412764 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m22:38:59.412764 [info ] [MainThread]: Registered adapter: snowflake=1.11.6
+[0m22:38:59.785700 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m22:38:59.860668 [debug] [MainThread]: Using snowflake connection "debug"
+[0m22:38:59.861668 [debug] [MainThread]: On debug: select 1 as id
+[0m22:38:59.861668 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m22:39:02.237400 [debug] [MainThread]: SQL status: SUCCESS 1 in 2.375 seconds
+[0m22:39:02.241460 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m22:39:02.244378 [info ] [MainThread]: [32mAll checks passed![0m
+[0m22:39:02.246371 [info ] [MainThread]: Your new dbt project "hvftr_transform" was created!
+Initialized new project in C:\Users\SURF\hvftr_pipeline\hvftr_transform\hvftr_transform
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:39:02.252923 [debug] [MainThread]: Command `dbt init` succeeded at 22:39:02.251922 after 98.14 seconds
+[0m22:39:02.255924 [debug] [MainThread]: Connection 'debug' was left open.
+[0m22:39:02.256919 [debug] [MainThread]: On debug: Close
+[0m22:39:03.041586 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002116ECB1AF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000211732D23C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002117F905280>]}
+[0m22:39:03.043589 [debug] [MainThread]: Flushing usage events
+[0m22:39:04.900763 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:46:32.987835 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000161BA81B3B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000161BB16E960>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000161BB86FF80>]}
+
+
+============================== 22:46:32.998592 | 5ff419af-8c76-4a5c-9d09-225093b3b8d4 ==============================
+[0m22:46:32.998592 [info ] [MainThread]: Running with dbt=1.12.0-b3
+[0m22:46:33.000658 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\SURF\\.dbt', 'invocation_command': 'dbt run', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m22:46:33.002655 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\SURF\hvftr_pipeline\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m22:46:33.003886 [debug] [MainThread]: Command `dbt run` failed at 22:46:33.003886 after 0.29 seconds
+[0m22:46:33.004885 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000161B8656450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000161BABD74A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000161B8E3FA70>]}
+[0m22:46:33.005884 [debug] [MainThread]: Flushing usage events
+[0m22:46:34.548219 [debug] [MainThread]: An error was encountered while trying to flush usage events
