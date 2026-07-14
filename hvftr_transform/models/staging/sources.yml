@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: hvftr
+    database: HVFTR_PIPELINE
+    schema: OPERATIONAL
+    tables:
+      - name: raw_users
+        identifier: USERS 
+      - name: raw_transactions
+        identifier: TRANSACTIONS 
+

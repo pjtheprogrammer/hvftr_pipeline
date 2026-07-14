@@ -78,7 +78,7 @@ def load_to_snowflake(users_table:pd.DataFrame, trx_table:pd.DataFrame):
         cursor.execute(
             'CREATE OR REPLACE TABLE TRANSACTIONS(' \
                 'TRANSACTION_ID VARCHAR,' \
-                'USR_ID VARCHAR,' \
+                'USER_ID VARCHAR,' \
                 'AMOUNT NUMBER(15,2),' \
                 'TRANSACTION_TYPE VARCHAR,' \
                 'STATUS VARCHAR,' \
